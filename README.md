@@ -11,6 +11,8 @@ EBSB-II Camp, Kerala · 1 January 2027
 
 </div>
 
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0A,100:A21517&height=120&section=header&text=HIMRAKSHAK%20360&fontSize=42&fontColor=FFFFFF" width="100%"/></p>
+
 > A **smart jacket** — not a wrist wearable — that watches the soldier, detects danger, alerts the team, and assists rescue, even without internet.
 
 <details open>
