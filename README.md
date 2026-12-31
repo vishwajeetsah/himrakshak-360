@@ -50,3 +50,5 @@ No Army testing, approval or survival guarantee claimed.
 </details>
 
 <div align="center"><b>Prepared by Vishwajeet Sah</b></div>
+
+<p align="center"><img src="cue-card.png" width="80%"/></p>
